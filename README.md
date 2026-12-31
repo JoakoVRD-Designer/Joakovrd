@@ -48,6 +48,7 @@ Mapa completo de mis habilidades, experiencia, formación y proyectos — tanto 
 
 - **Electrónica:** reparación de placas PCB, soldadura electrónica, trabajo con microcontroladores (**ESP32-S3**, **ESP32-P4**, Arduino), IoT y protocolo MQTT.
 - **Diseño y renderizado 3D:** SolidWorks, Blender, Cinema 4D, KeyShot, Three.js e impresión 3D de prototipos y chasis.
+- **Edición gráfica y diseño digital:** Adobe Photoshop (edición de imágenes, retoque, miniaturas y piezas visuales).
 
 ---
 
